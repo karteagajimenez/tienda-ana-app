@@ -35,7 +35,7 @@ app.use(session({
         sameSite: 'lax',
 
         // Tiempo predeterminado
-        maxAge: 1000 * 60 * 60 * 8
+        maxAge: 1000 * 60 * 15
     }
 }));
 
@@ -712,7 +712,7 @@ else if (
 ) {
 
     req.session.cookie.maxAge =
-        1000 * 60 * 60 * 8;
+        1000 * 60 * 15;
 
 }
 
